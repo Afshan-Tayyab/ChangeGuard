@@ -114,9 +114,3 @@ ChangeGuard supports text extraction from PDF, DOCX, and TXT documents, allowing
 The main objective of ChangeGuard is to make document comparison more meaningful, understandable, and context-aware. By combining NLP techniques with sentence similarity methods, the system aims to go beyond traditional word-level comparison and help users understand the actual impact of modifications.
 
 The project demonstrates the practical application of Natural Language Processing, semantic analysis, machine learning techniques, and backend development in solving a real-world document comparison problem.
-
-## Conclusion
-
-ChangeGuard provides an intelligent approach to comparing document versions by focusing on semantic meaning and contextual differences. By integrating FastAPI, spaCy, scikit-learn, PyMuPDF, python-docx, and frontend technologies, the project combines document processing, linguistic analysis, and similarity detection into a single application.
-
-It demonstrates how NLP techniques can be used to identify meaningful changes and generate explanations that make document comparison easier to understand.
